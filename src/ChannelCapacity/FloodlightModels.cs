@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace SdnMonitoring.Models;
+namespace ChannelCapacity;
 
 public class PortDescContainer
 {

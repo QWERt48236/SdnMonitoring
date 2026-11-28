@@ -1,2 +1,5 @@
 bin/
 obj/
+raw-data.json
+console-output.txt
+src/MonitoringData/

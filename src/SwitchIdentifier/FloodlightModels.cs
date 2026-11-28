@@ -1,9 +1,12 @@
 using System.Text.Json.Serialization;
 
-namespace SdnMonitoring.Models;
+namespace SwitchIdentifier;
 
 public class SwitchInfo
 {
     [JsonPropertyName("switchDPID")]
     public string SwitchDPID { get; set; } = string.Empty;
+
+    [JsonPropertyName("openFlowVersion")]
+    public string OpenFlowVersion { get; set; } = string.Empty;
 }
